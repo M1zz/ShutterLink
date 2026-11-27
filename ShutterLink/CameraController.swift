@@ -1,6 +1,7 @@
 import AVFoundation
 import CoreImage
 import ImageIO
+import LeeoKit
 import Photos
 import UIKit
 
@@ -707,6 +708,8 @@ final class CameraController: NSObject, ObservableObject, @unchecked Sendable {
     // MARK: Capture
 
     private func fire() {
+        // 셔터가 실제로 눌린 순간 하나 — 연사 · 인터벌도 한 번으로 센다.
+        LeeoAnalyticsCenter.track(.custom(name: "shutter_fired", parameters: [:]))
         let busyFor = mode == .photo ? Double(burstCount) * DriveOptions.burstSpacing : 0
         autoTriggerQuietUntil = Date().addingTimeInterval(2.5 + busyFor)
         switch mode {

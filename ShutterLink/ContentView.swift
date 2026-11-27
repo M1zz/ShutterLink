@@ -113,7 +113,10 @@ private struct CameraScreen: View {
             get: { !settings.hasSeenOnboarding },
             set: { if !$0 { settings.hasSeenOnboarding = true } }
         )) {
-            OnboardingView(startPage: Self.demoOnboardingPage) { settings.hasSeenOnboarding = true }
+            OnboardingView(startPage: Self.demoOnboardingPage) {
+                LeeoAnalyticsCenter.track(.custom(name: "onboarding_completed", parameters: [:]))
+                settings.hasSeenOnboarding = true
+            }
                 .foldConfined()
         }
         .alert("ShutterLink", isPresented: Binding(
