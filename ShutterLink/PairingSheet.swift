@@ -35,7 +35,7 @@ struct PairingSheet: View {
                             .tracking(8)
                     }
 
-                    Text("Point the other iPhone's Camera at the QR code. The ShutterLink Remote App Clip opens without installing anything. Keep this app open while shooting.")
+                    Text("The ShutterLink Remote App Clip opens without installing anything. Keep this app open while shooting.")
                         .font(.body)
                         .multilineTextAlignment(.center)
                         .foregroundStyle(.secondary)

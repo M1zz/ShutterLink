@@ -21447,6 +21447,148 @@
         }
       }
     },
+    "The ShutterLink Remote App Clip opens without installing anything. Keep this app open while shooting." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치 없이 ShutterLink 리모컨 App Clip이 열립니다. 촬영하는 동안 이 앱을 열어 두세요."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール不要でShutterLinkリモコンのAppクリップが開きます。撮影中はこのアプリを開いたままにしておいてください。"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ShutterLink Remote App Clip opens without installing anything. Keep this app open while shooting."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无需安装即可打开 ShutterLink 遥控器 App Clip。拍摄期间请保持此 App 开启。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不需安裝即可開啟 ShutterLink 遙控器 App Clip。拍攝期間請保持此 App 開啟。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мини-приложение «Пульт ShutterLink» откроется без установки. Во время съёмки не закрывайте это приложение."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El App Clip del control de ShutterLink se abre sin instalar nada. Mantén esta app abierta mientras haces fotos."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der App Clip „ShutterLink Fernbedienung“ öffnet sich ohne Installation. Lass diese App beim Fotografieren geöffnet."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’App Clip Télécommande ShutterLink s’ouvre sans rien installer. Gardez cette app ouverte pendant la prise de vue."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’App Clip Telecomando ShutterLink si apre senza installare nulla. Tieni aperta questa app mentre scatti."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O App Clip Controle ShutterLink abre sem instalar nada. Mantenha este app aberto enquanto fotografa."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip รีโมต ShutterLink จะเปิดขึ้นโดยไม่ต้องติดตั้งอะไร เปิดแอปนี้ค้างไว้ระหว่างถ่ายภาพ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip Điều khiển ShutterLink sẽ mở ra mà không cần cài gì. Hãy để ứng dụng này mở trong lúc chụp."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip Ovladač ShutterLink se otevře bez instalace. Při focení nechte tuto aplikaci otevřenou."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip’en ShutterLink-fjernbetjening åbner uden installation. Hold denne app åben, mens du tager billeder."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το App Clip Τηλεχειριστήριο ShutterLink ανοίγει χωρίς εγκατάσταση. Κρατήστε αυτή την εφαρμογή ανοιχτή κατά τη λήψη."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ShutterLink-kaukosäädin-App Clip aukeaa ilman asennusta. Pidä tämä sovellus auki kuvauksen ajan."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip Remote ShutterLink terbuka tanpa perlu memasang apa pun. Biarkan app ini terbuka saat memotret."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip-en ShutterLink-fjernkontroll åpnes uten installasjon. Hold denne appen åpen mens du tar bilder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De App Clip ShutterLink-afstandsbediening opent zonder iets te installeren. Laat deze app open tijdens het fotograferen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip Pilot ShutterLink otworzy się bez instalowania czegokolwiek. Podczas robienia zdjęć nie zamykaj tej aplikacji."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Clip-en ShutterLink-fjärrkontroll öppnas utan installation. Håll den här appen öppen medan du fotograferar."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ShutterLink Kumanda App Clip’i hiçbir şey yüklemeden açılır. Çekim sırasında bu uygulamayı açık tutun."
+          }
+        }
+      }
+    },
     "Raise an open palm toward the camera to start the timer." : {
       "localizations" : {
         "ko" : {

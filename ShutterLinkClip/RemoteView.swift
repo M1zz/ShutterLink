@@ -258,7 +258,7 @@ private struct RemoteControlView: View {
             VStack(spacing: 6) {
                 LevelIndicator(tilt: status.tilt)
                 if !simpleMode {
-                    SceneBadges(faces: status.faces, edgeWarning: status.edgeWarning, autoCapture: status.autoCapture)
+                    SceneBadges(faces: status.faces, edgeWarning: status.edgeWarning)
                 }
                 Spacer()
             }

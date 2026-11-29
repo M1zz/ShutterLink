@@ -259,8 +259,7 @@ private struct CameraScreen: View {
             }
             HStack(alignment: .top, spacing: 8) {
                 if settings.showFaceCount {
-                    // The hands-free mode already shows in the controls bar.
-                    SceneBadges(faces: camera.faces, edgeWarning: camera.edgeWarning, autoCapture: .off)
+                    SceneBadges(faces: camera.faces, edgeWarning: camera.edgeWarning)
                 }
                 // Only speak up when the phone is off level.
                 if settings.showLevel, let tilt = camera.tilt, abs(tilt) > 1 {

@@ -16,11 +16,6 @@ struct SettingsView: View {
                     Toggle(isOn: $settings.flashCountdown) {
                         Label("Flash light countdown", systemImage: "flashlight.on.fill")
                     }
-                } header: {
-                    Text("Countdown")
-                } footer: {
-                    Text("The camera counts down out loud and blinks its light, so a group standing far away knows exactly when the photo is taken.")
-                        .font(.body)
                 }
 
                 Section("Viewfinder") {

@@ -463,35 +463,24 @@ struct LevelIndicator: View {
 struct SceneBadges: View {
     let faces: Int
     let edgeWarning: Bool
-    let autoCapture: AutoCapture
 
     var body: some View {
-        HStack(spacing: 8) {
-            HStack(spacing: 6) {
-                Image(systemName: "person.2.fill")
-                Text("\(faces)")
-                    .monospacedDigit()
-                if edgeWarning {
-                    Image(systemName: "exclamationmark.triangle.fill")
-                }
-            }
-            .font(.body.weight(.semibold))
-            .foregroundStyle(edgeWarning ? Color.black : Color.white)
-            .padding(.horizontal, 12)
-            .padding(.vertical, 6)
-            .background(edgeWarning ? Color.yellow : Color.black.opacity(0.5), in: Capsule())
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(String(localized: "\(faces) in frame"))
-            .accessibilityValue(edgeWarning ? String(localized: "Someone is at the edge of the frame") : "")
-            if autoCapture != .off {
-                Image(systemName: autoCapture.symbol)
-                    .font(.body.weight(.semibold))
-                    .foregroundStyle(.yellow)
-                    .frame(width: 34, height: 34)
-                    .background(Color.black.opacity(0.5), in: Circle())
-                    .accessibilityLabel(autoCapture.title)
+        HStack(spacing: 6) {
+            Image(systemName: "person.2.fill")
+            Text("\(faces)")
+                .monospacedDigit()
+            if edgeWarning {
+                Image(systemName: "exclamationmark.triangle.fill")
             }
         }
+        .font(.body.weight(.semibold))
+        .foregroundStyle(edgeWarning ? Color.black : Color.white)
+        .padding(.horizontal, 12)
+        .padding(.vertical, 6)
+        .background(edgeWarning ? Color.yellow : Color.black.opacity(0.5), in: Capsule())
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(String(localized: "\(faces) in frame"))
+        .accessibilityValue(edgeWarning ? String(localized: "Someone is at the edge of the frame") : "")
         .allowsHitTesting(false)
     }
 }
