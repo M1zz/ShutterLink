@@ -62,9 +62,7 @@ struct GalleryView: View {
                 .padding()
 
                 if visible.isEmpty {
-                    ContentUnavailableView("No shots yet",
-                                           systemImage: "photo.on.rectangle.angled",
-                                           description: Text("Photos and videos you take with ShutterLink appear here."))
+                    ContentUnavailableView("No shots yet", systemImage: "photo.on.rectangle.angled")
                 } else {
                     ScrollView {
                         // 찍은 것을 보러 온 자리. 쌓인 장수가 숫자로 보일 때만, 드물게 응원을 부탁한다.

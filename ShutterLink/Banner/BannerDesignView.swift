@@ -60,7 +60,7 @@ struct BannerDesignForm: View {
                 ColorPicker("Bottom Text", selection: $design.footerColor, supportsOpacity: false)
             }
 
-            Section("Logo") {
+            Section {
                 PhotosPicker(selection: $logoItem, matching: .images) {
                     Label(design.logoImage == nil ? "Add Logo Image" : "Change Logo", systemImage: "photo")
                 }
