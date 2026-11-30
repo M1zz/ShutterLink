@@ -16,7 +16,7 @@ import LeeoKit
 
 extension ShutterLinkSpec {
     static var roadmap: [LeeoRoadmapItem] {[
-        .init(id: "watch.remote", status: .shipped("1.1.0"),
+        .init(id: "watch.remote", status: .shipped("2026.49.1"),
               title: NSLocalizedString("Apple Watch remote", comment: "Roadmap item: watch.remote"),
               detail: NSLocalizedString("See what the camera sees on your wrist and take the photo with one tap, so you can be in the group photo too.", comment: "Roadmap item detail: watch.remote")),
         .init(id: "ipad.tripod", status: .planned,

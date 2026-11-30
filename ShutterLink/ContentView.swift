@@ -5,6 +5,8 @@ import SwiftUI
 
 struct ContentView: View {
     @EnvironmentObject private var model: AppModel
+    /// 처음 안내와 권한 물음이 끝난 뒤에만 축하 · 감사 카드를 얹는다.
+    @State private var celebrates = false
 
     var body: some View {
         // 아이폰 듀오를 펴면 고르는 쪽(가로면 왼쪽, 세로면 아래)에 촬영 화면, 결과 쪽(오른쪽, 위)에 찍은 사진.
@@ -25,6 +27,12 @@ struct ContentView: View {
             // (@Published emits its current value on subscribe, so this also covers later launches.)
             .onReceive(model.camera.settings.$hasSeenOnboarding) { seen in
                 if seen, !CameraScreen.isDemo { model.start() }
+            }
+            // 모든 사용자가 한 번은 감사 인사를 받는다. 새 버전 안내 · 함께 쓰기 좋은 앱도 여기서 뜬다 (LeeoKit).
+            // 권한 물음이 다 지나간 뒤에 얹는다 — 처음 안내나 물음 창에 가려지지 않게. 빈 판은 터치를 받지 않는다.
+            .onReceive(model.camera.$didAskPermissions) { celebrates = $0 }
+            .overlay {
+                if celebrates { Color.clear.leeoCelebrations(appName: ShutterLinkSpec.appName) }
             }
     }
 }

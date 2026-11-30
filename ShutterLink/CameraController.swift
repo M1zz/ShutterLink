@@ -13,6 +13,8 @@ final class CameraController: NSObject, ObservableObject, @unchecked Sendable {
     // MARK: Published state (main thread)
 
     @Published private(set) var mode: CaptureMode = .photo
+    /// 카메라 · 마이크 · 사진 권한 물음이 다 지나갔다. 그 뒤에 띄울 것(감사 카드)이 물음 창에 가려지지 않게.
+    @Published private(set) var didAskPermissions = false
     @Published private(set) var isRecording = false
     @Published private(set) var recordingSeconds = 0
     @Published private(set) var timerSeconds = 0
@@ -174,6 +176,7 @@ final class CameraController: NSObject, ObservableObject, @unchecked Sendable {
             }
             let audioGranted = await AVCaptureDevice.requestAccess(for: .audio)
             _ = await PHPhotoLibrary.requestAuthorization(for: .addOnly)
+            await MainActor.run { self.didAskPermissions = true }
             sessionQueue.async {
                 guard !self.didStart else { return }
                 self.didStart = true
