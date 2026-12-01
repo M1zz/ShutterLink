@@ -477,7 +477,7 @@ ShutterLink：布條團體照
 
 ### 키워드
 
-同學會,派對,團隊,活動,家庭,自拍,腳架,計時,AR,拍照,微笑,拍手,手掌,藍牙,連拍,聚會,畢業,婚禮,班級,同事,聚餐,生日,運動會,尾牙,旅行,遠端拍照,手勢拍照,防閉眼,快門
+同學會,派對,團隊,活動,家庭,自拍,腳架,計時,AR,拍照,微笑,拍手,手掌,藍牙,連拍,聚會,畢業,婚禮,班級,同事,聚餐,生日,運動會,尾牙,旅行,遠端拍照,手勢拍照,防閉眼,快門,合照
 
 ### 프로모션 텍스트
 
@@ -1175,7 +1175,7 @@ ShutterLink: ảnh nhóm băng rôn
 
 ### 키워드
 
-họp lớp,tiệc,đội nhóm,sự kiện,gia đình,selfie,chân máy,hẹn giờ,AR,nụ cười,vỗ tay,bluetooth
+họp lớp,tiệc,đồng đội,sự kiện,gia đình,selfie,chân máy,hẹn giờ,AR,nụ cười,vỗ tay,bluetooth,kỷ niệm
 
 ### 프로모션 텍스트
 
@@ -1260,7 +1260,7 @@ Ovladač bez instalace
 
 ### 키워드
 
-sraz,oslava,tým,akce,rodina,selfie,stativ,časovač,AR,fotokoutek,úsměv,tlesknutí,dlaň,bluetooth
+sraz,oslava,tým,akce,rodina,selfie,stativ,časovač,AR,fotokoutek,úsměv,tlesknutí,dlaň,bluetooth,třída
 
 ### 프로모션 텍스트
 
@@ -1430,7 +1430,7 @@ ShutterLink: φωτογραφία πανό
 
 ### 키워드
 
-συνάντηση,πάρτι,ομάδα,εκδήλωση,οικογένεια,σέλφι,τρίποδο,χρονόμετρο,AR,χαμόγελο,χειροκρότημα
+συνάντηση,πάρτι,ομάδα,εκδήλωση,οικογένεια,σέλφι,τρίποδο,χρονόμετρο,AR,χαμόγελο,χειροκρότημα,γάμος
 
 ### 프로모션 텍스트
 
@@ -1855,7 +1855,7 @@ Pilot bez instalacji
 
 ### 키워드
 
-zjazd,impreza,zespół,wydarzenie,rodzina,selfie,statyw,minutnik,AR,fotobudka,uśmiech,bluetooth
+zjazd,impreza,zespół,wydarzenie,rodzina,selfie,statyw,minutnik,AR,fotobudka,uśmiech,bluetooth,ślub
 
 ### 프로모션 텍스트
 
@@ -2025,7 +2025,7 @@ Kurulumsuz uzaktan kumanda
 
 ### 키워드
 
-buluşma,parti,ekip,etkinlik,aile,selfie,tripod,zamanlayıcı,AR,gülümseme,alkış,avuç,bluetooth
+buluşma,parti,ekip,etkinlik,aile,selfie,tripod,zamanlayıcı,AR,gülümseme,alkış,avuç,bluetooth,düğün
 
 ### 프로모션 텍스트
 
