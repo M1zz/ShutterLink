@@ -1,4 +1,5 @@
 import AVKit
+import ImageIO
 import LeeoKit
 import SwiftUI
 
@@ -191,6 +192,8 @@ private struct ShotDetailView: View {
     @ObservedObject var store: ShotStore
     let shot: Shot
     @Environment(\.dismiss) private var dismiss
+    /// Full-size photos are tens of megapixels; decode a screen-sized copy off the main thread, once.
+    @State private var photo: UIImage?
 
     var body: some View {
         NavigationStack {
@@ -198,8 +201,8 @@ private struct ShotDetailView: View {
                 Group {
                     switch shot.kind {
                     case .photo:
-                        if let image = UIImage(contentsOfFile: store.fileURL(for: shot).path) {
-                            Image(uiImage: image).resizable().scaledToFit()
+                        if let photo {
+                            Image(uiImage: photo).resizable().scaledToFit()
                         }
                     case .video:
                         VideoPlayer(player: AVPlayer(url: store.fileURL(for: shot)))
@@ -228,6 +231,19 @@ private struct ShotDetailView: View {
             }
         }
         .preferredColorScheme(.dark)
+        .task(id: shot.id) {
+            guard shot.kind == .photo else { return }
+            let url = store.fileURL(for: shot)
+            photo = await Task.detached(priority: .userInitiated) {
+                guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+                      let image = CGImageSourceCreateThumbnailAtIndex(source, 0, [
+                          kCGImageSourceCreateThumbnailFromImageAlways: true,
+                          kCGImageSourceCreateThumbnailWithTransform: true,
+                          kCGImageSourceThumbnailMaxPixelSize: 2048
+                      ] as CFDictionary) else { return nil }
+                return UIImage(cgImage: image)
+            }.value
+        }
     }
 
     /// Other frames from the same group shot; tap one to make it the best.

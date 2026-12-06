@@ -794,7 +794,12 @@ final class CameraController: NSObject, ObservableObject, @unchecked Sendable {
         case .on: flashMode = .on
         }
         sessionQueue.async {
-            guard self.session.isRunning else { return }
+            // capturePhoto raises an exception when the output has no live video connection
+            // (output not added, or the session stopped), so skip the shot instead.
+            guard self.session.isRunning, self.photoOutput.connection(with: .video)?.isActive == true else {
+                if let burstID { DispatchQueue.main.async { self.burstPhotoFailed(burstID) } }
+                return
+            }
             if let angle, let connection = self.photoOutput.connection(with: .video),
                connection.isVideoRotationAngleSupported(angle) {
                 connection.videoRotationAngle = angle
