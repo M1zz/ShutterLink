@@ -41,9 +41,6 @@ private struct ConnectionView: View {
                 .font(.system(size: 56))
                 .foregroundStyle(.yellow)
                 .accessibilityHidden(true)
-            Text("ShutterLink Remote")
-                .font(.title.bold())
-
             switch remote.phase {
             case .waitingForBluetooth, .scanning, .connecting, .pairing:
                 ProgressView()
