@@ -49,6 +49,8 @@ struct SettingsView: View {
                     }
                     LeeoShareAppLink<ShutterLinkSpec>()
                     LeeoTipJarLink<ShutterLinkSpec>(tipJar: ShutterLinkSpec.tipJar)
+                    // Siri와 단축어 — 앱을 열지 않고 Siri 에게 할 수 있는 말 (LeeoKit).
+                    NavigationLink(LeeoShortcutsText.entry) { LeeoShortcutsView(appName: ShutterLinkSpec.displayName) }
                     NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<ShutterLinkSpec>() }
                     NavigationLink { LeeoVaultView(appName: ShutterLinkSpec.displayName) } label: {
                         Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
