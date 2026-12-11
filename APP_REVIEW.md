@@ -139,21 +139,21 @@ Thank you for taking another look.
 - 사파리 안내 페이지(`docs/r/index.html`)가 코드를 크게 보여 주고, 앱이 있으면 어디를 누르는지 한국어 · 영어로 안내한다.
 - 본앱 associated domains 에 `applinks:m1zz.github.io` — 루트 사이트 AASA 에 본앱 경로를 더하면 QR 이 본앱을 바로 연다.
 
-### Resolution Center 답장 (영어, 그대로 붙여 넣기)
+### Resolution Center 답장 (2026-12-11 보냄 · 메모 넣음 · build 8 로 다시 제출 → 심사 대기)
 
 ```
 Hello App Review team,
 
-Thank you for testing ShutterLink on two devices. We found the cause and fixed it in the new build.
+Thank you for testing ShutterLink on two devices. We found the cause and fixed it in build 8.
 
 The remote control used to exist only in our App Clip. Because the App Clip is not available before the app is released, and because the full app was installed on both of your devices, scanning the QR code opened the full app (or a web page) instead of the remote, and the second device had no way to connect. That is why the core feature appeared unresponsive.
 
-In the new build the full app can also be the remote:
+In build 8 the full app can also be the remote:
 - On the camera device, tap the QR button at the top left. A QR code and a 4-digit pairing code appear.
 - On the other device, open ShutterLink, tap the same QR button, then tap "Use this iPhone as the remote" and enter the 4-digit code. The live view appears and the shutter, timer, zoom and other controls work.
 - If the full app is opened from the QR code link, it goes straight to the remote screen and connects.
 
-We tested this with the full app installed on both devices. It works on iPad as well. The two devices connect over Bluetooth, so please keep Bluetooth on and allow Bluetooth access on both devices. No account, Wi-Fi or internet connection is needed.
+The two devices connect over Bluetooth, so please keep Bluetooth on and allow Bluetooth access on both devices. No account, Wi-Fi or internet connection is needed. The same steps are in the App Review notes.
 
 Banner mode, the main feature, also works on a single device: choose Banner in the mode row above the shutter, point at the floor a few meters away and tap it, then press the shutter.
 
