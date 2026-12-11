@@ -23,7 +23,7 @@ settings:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    majorVersion: 3.68.1
+    majorVersion: 3.72.0
 targets:
   ShutterLink:
     type: application
