@@ -12,7 +12,7 @@ struct ContentView: View {
         // 아이폰 듀오를 펴면 고르는 쪽(가로면 왼쪽, 세로면 아래)에 촬영 화면, 결과 쪽(오른쪽, 위)에 찍은 사진.
         // 접혀 있거나 보통 아이폰이면 촬영 화면만 — 지금 화면 그대로.
         FoldSplitView {
-            CameraScreen(model: model, camera: model.camera, remote: model.remote,
+            CameraScreen(model: model, isRemote: model.showsRemote, camera: model.camera, remote: model.remote,
                          settings: model.camera.settings, shots: model.camera.shots)
         } result: {
             GalleryView(store: model.camera.shots, showsClose: false)
@@ -25,12 +25,23 @@ struct ContentView: View {
             }
             // Ask for camera access after the first-launch guide, not on top of it.
             // (@Published emits its current value on subscribe, so this also covers later launches.)
-            .onReceive(model.camera.settings.$hasSeenOnboarding) { seen in
-                if seen, !CameraScreen.isDemo { model.start() }
+            // Not while this iPhone is the remote: it doesn't need the camera, and the permission alerts
+            // would cover the remote screen.
+            .onReceive(model.camera.settings.$hasSeenOnboarding.combineLatest(model.$showsRemote)) { seen, isRemote in
+                if seen, !isRemote, !CameraScreen.isDemo { model.start() }
             }
             // 모든 사용자가 한 번은 감사 인사를 받는다. 새 버전 안내 · 함께 쓰기 좋은 앱도 여기서 뜬다 (LeeoKit).
             // 권한 물음이 다 지나간 뒤에 얹는다 — 처음 안내나 물음 창에 가려지지 않게. 빈 판은 터치를 받지 않는다.
             .onReceive(model.camera.$didAskPermissions) { celebrates = $0 }
+            // This iPhone as the remote for another camera iPhone. An overlay, not a cover,
+            // so it can open under the first-launch guide when the QR code launches the app.
+            .overlay {
+                if model.showsRemote {
+                    RemoteView(remote: model.remoteControl) { model.showsRemote = false }
+                        .transition(.move(edge: .bottom))
+                }
+            }
+            .animation(.easeInOut(duration: 0.25), value: model.showsRemote)
             .overlay {
                 if celebrates { Color.clear.leeoCelebrations(appName: ShutterLinkSpec.appName) }
             }
@@ -39,6 +50,8 @@ struct ContentView: View {
 
 private struct CameraScreen: View {
     let model: AppModel
+    /// This iPhone is showing the remote screen over the camera.
+    let isRemote: Bool
     @ObservedObject var camera: CameraController
     @ObservedObject var remote: RemotePeripheral
     @ObservedObject var settings: AppSettings
@@ -105,7 +118,10 @@ private struct CameraScreen: View {
         .animation(.easeInOut(duration: 0.2), value: banner.controller.isAdjusting)
         .animation(.easeInOut(duration: 0.3), value: camera.turn)
         .sheet(isPresented: $showPairing) {
-            PairingSheet(url: model.invocationURL, code: model.sessionCode, remote: remote)
+            PairingSheet(url: model.invocationURL, code: model.sessionCode, remote: remote) {
+                showPairing = false
+                model.openRemote()
+            }
         }
         .sheet(isPresented: $showSettings) {
             SettingsView(settings: settings)
@@ -118,7 +134,8 @@ private struct CameraScreen: View {
                 .foldConfined()
         }
         .fullScreenCover(isPresented: Binding(
-            get: { !settings.hasSeenOnboarding },
+            // The camera guide waits while this iPhone is the remote (the QR code can launch the app for the first time).
+            get: { !settings.hasSeenOnboarding && !isRemote },
             set: { if !$0 { settings.hasSeenOnboarding = true } }
         )) {
             OnboardingView(startPage: Self.demoOnboardingPage) {
@@ -358,6 +375,7 @@ private struct CameraScreen: View {
         remote.applyDemo(connected: screen == "pairing" ? 0 : 1)
         switch screen {
         case "pairing": showPairing = true
+        case "useAsRemote": model.openRemote(RemoteConfig.invocationURL(code: "1234"))
         case "gallery":
             camera.loadDemoShots()
             showGallery = true

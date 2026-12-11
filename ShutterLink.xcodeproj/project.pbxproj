@@ -85,6 +85,8 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				PreviewStream.swift,
+				RemoteCentral.swift,
+				RemoteView.swift,
 				SharedViews.swift,
 			);
 			target = AA0000000000000000000032 /* ShutterLinkWatch */;

@@ -1,7 +1,10 @@
 import SwiftUI
 
+/// The remote screen. The App Clip shows it on its own; the full app shows it over the camera
+/// (“Use this iPhone as the remote”), with `onClose` to go back to the camera.
 struct RemoteView: View {
     @ObservedObject var remote: RemoteCentral
+    var onClose: (() -> Void)? = nil
 
     var body: some View {
         ZStack {
@@ -10,6 +13,20 @@ struct RemoteView: View {
                 RemoteControlView(remote: remote)
             } else {
                 ConnectionView(remote: remote)
+                    .overlay(alignment: .topLeading) {
+                        if let onClose {
+                            Button {
+                                remote.disconnect()
+                                onClose()
+                            } label: {
+                                Image(systemName: "xmark")
+                                    .font(.title3.weight(.semibold))
+                                    .frame(width: 44, height: 44)
+                            }
+                            .accessibilityLabel(String(localized: "Close"))
+                            .padding(8)
+                        }
+                    }
             }
         }
         .preferredColorScheme(.dark)

@@ -11,6 +11,11 @@ final class AppModel: ObservableObject {
     let watch = WatchRelay()
     let sessionCode: String
 
+    /// This iPhone as the remote for another camera iPhone. The App Clip is the usual remote,
+    /// but when the other person already has the full app, scanning the QR code opens this app instead.
+    let remoteControl = RemoteCentral()
+    @Published var showsRemote = false
+
     private var cancellables = Set<AnyCancellable>()
 
     var invocationURL: URL { RemoteConfig.invocationURL(code: sessionCode) }
@@ -55,7 +60,20 @@ final class AppModel: ObservableObject {
         watch.activate()
     }
 
+    /// Shows the remote screen. With a URL from the QR code, connects to that camera right away.
+    @MainActor func openRemote(_ url: URL? = nil) {
+        if let url {
+            guard let code = RemoteConfig.code(from: url), code != sessionCode else { return }
+            remoteControl.connect(code: code)
+        }
+        showsRemote = true
+    }
+
+    private var didStart = false
+
     func start() {
+        guard !didStart else { return }
+        didStart = true
         camera.start()
         remote.start()
         pushStatus()

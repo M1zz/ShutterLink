@@ -5,6 +5,8 @@ struct PairingSheet: View {
     let url: URL
     let code: String
     @ObservedObject var remote: RemotePeripheral
+    /// Turns this iPhone into the remote for another camera iPhone.
+    var useAsRemote: () -> Void
     @Environment(\.dismiss) private var dismiss
     /// The code grows with Dynamic Type.
     @ScaledMetric(relativeTo: .largeTitle) private var codeSize: CGFloat = 44
@@ -54,6 +56,16 @@ struct PairingSheet: View {
                                 .font(.body)
                         }
                         .buttonStyle(.bordered)
+                    }
+
+                    Divider()
+
+                    VStack(spacing: 8) {
+                        Text("Is the camera on another iPhone?")
+                            .font(.headline)
+                        Button("Use this iPhone as the remote", systemImage: "iphone.radiowaves.left.and.right",
+                               action: useAsRemote)
+                            .buttonStyle(.borderedProminent)
                     }
                 }
                 .padding(24)
