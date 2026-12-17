@@ -5,10 +5,21 @@ struct SettingsView: View {
     @ObservedObject var settings: AppSettings
     @Environment(\.dismiss) private var dismiss
     @State private var showGuide = false
+    /// 팁 상품은 앱이 뜬 뒤에 온다. 올 때까지는 요금제와 응원 칸을 통째로 세우지 않는다(빈 머리만 남지 않게).
+    @ObservedObject private var tipJar = ShutterLinkSpec.tipJar
 
     var body: some View {
         NavigationStack {
             Form {
+                // 요금제와 응원 - 설정 맨 위. 무료 앱이라 개발자 응원하기 한 줄뿐이다.
+                if tipJar.isAvailable {
+                    Section {
+                        LeeoTipJarLink<ShutterLinkSpec>(tipJar: tipJar)
+                    } header: {
+                        Text(LeeoTipText.planSection)
+                    }
+                }
+
                 Section {
                     Toggle(isOn: $settings.voiceCountdown) {
                         Label("Voice countdown", systemImage: "speaker.wave.2.fill")
@@ -48,7 +59,6 @@ struct SettingsView: View {
                         Label("How to use ShutterLink", systemImage: "questionmark.circle")
                     }
                     LeeoShareAppLink<ShutterLinkSpec>()
-                    LeeoTipJarLink<ShutterLinkSpec>(tipJar: ShutterLinkSpec.tipJar)
                     // Siri와 단축어 — 앱을 열지 않고 Siri 에게 할 수 있는 말 (LeeoKit).
                     NavigationLink(LeeoShortcutsText.entry) { LeeoShortcutsView(appName: ShutterLinkSpec.displayName) }
                     NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<ShutterLinkSpec>() }
