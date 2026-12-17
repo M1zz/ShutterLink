@@ -52,6 +52,8 @@ struct SettingsView: View {
                     // Siri와 단축어 — 앱을 열지 않고 Siri 에게 할 수 있는 말 (LeeoKit).
                     NavigationLink(LeeoShortcutsText.entry) { LeeoShortcutsView(appName: ShutterLinkSpec.displayName) }
                     NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<ShutterLinkSpec>() }
+                    // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
+                    LeeoFamilySettingsRow<ShutterLinkSpec>()
                     NavigationLink { LeeoVaultView(appName: ShutterLinkSpec.displayName) } label: {
                         Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
                     }
