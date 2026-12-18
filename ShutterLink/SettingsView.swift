@@ -67,6 +67,7 @@ struct SettingsView: View {
                     NavigationLink { LeeoVaultView(appName: ShutterLinkSpec.displayName) } label: {
                         Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
                     }
+                    LeeoDataPromiseLink<ShutterLinkSpec>()
                     LabeledContent("Version", value: Bundle.main.appVersion)
                 }
             }
