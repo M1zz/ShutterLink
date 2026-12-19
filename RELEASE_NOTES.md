@@ -1,5 +1,151 @@
 # 릴리즈 노트
 
+## 2026.51.1
+
+### 앱스토어 (ko)
+
+버튼이 눌리지 않던 문제를 고쳤어요
+설정에서 내 데이터가 어디 있는지 볼 수 있어요
+앱 아이콘을 새로 그렸어요
+
+### App Store (en-US)
+
+Fixed buttons that did not respond to taps
+See where your data is kept in Settings
+A freshly redrawn app icon
+
+### App Store (en-GB)
+
+Fixed buttons that did not respond to taps
+See where your data is kept in Settings
+A freshly redrawn app icon
+
+### App Store (ja)
+
+ボタンが反応しない問題を修正しました
+設定でデータの保存場所を確認できます
+アプリのアイコンを新しく描き直しました
+
+### App Store (zh-Hans)
+
+修复了按钮点按没有反应的问题
+可在设置中查看数据保存在哪里
+重新绘制了 App 图标
+
+### App Store (zh-Hant)
+
+修正了按鈕點按沒有反應的問題
+可在設定中查看資料存放在哪裡
+重新繪製了 App 圖像
+
+### 앱스토어 (러시아어)
+
+Исправили кнопки, которые не нажимались
+В настройках видно, где хранятся ваши данные
+Обновили значок приложения
+
+### App Store (es-ES)
+
+Corregido: los botones no respondían
+Consulta en Ajustes dónde se guardan tus datos
+Nuevo diseño del icono de la app
+
+### App Store (de-DE)
+
+Behoben: Tasten reagierten nicht auf Tippen
+In den Einstellungen sehen, wo deine Daten liegen
+Neu gezeichnetes App-Symbol
+
+### App Store (fr-FR)
+
+Correction des boutons qui ne répondaient pas
+Voyez dans Réglages où sont vos données
+Nouvelle icône de l’app
+
+### 앱스토어 (이탈리아어)
+
+Corretti i pulsanti che non rispondevano
+In Impostazioni vedi dove sono i tuoi dati
+Icona dell’app ridisegnata
+
+### App Store (pt-BR)
+
+Corrigimos os botões que não respondiam
+Veja nos Ajustes onde seus dados ficam
+Ícone do app redesenhado
+
+### 앱스토어 (태국어)
+
+แก้ปัญหาปุ่มกดไม่ติดแล้ว
+ดูได้ในการตั้งค่าว่าข้อมูลของคุณอยู่ที่ไหน
+วาดไอคอนแอปใหม่
+
+### 앱스토어 (베트남어)
+
+Đã sửa lỗi các nút không bấm được
+Xem dữ liệu của bạn nằm ở đâu trong Cài đặt
+Biểu tượng ứng dụng được vẽ lại
+
+### 앱스토어 (체코어)
+
+Opravena tlačítka, která nereagovala
+V Nastavení uvidíte, kde jsou vaše data
+Nově nakreslená ikona aplikace
+
+### 앱스토어 (덴마크어)
+
+Rettet: knapper reagerede ikke på tryk
+Se i Indstillinger, hvor dine data ligger
+Nytegnet appsymbol
+
+### 앱스토어 (그리스어)
+
+Διορθώθηκαν τα κουμπιά που δεν ανταποκρίνονταν
+Δείτε στις Ρυθμίσεις πού βρίσκονται τα δεδομένα σας
+Νέο εικονίδιο εφαρμογής
+
+### 앱스토어 (핀란드어)
+
+Korjattu painikkeet, jotka eivät reagoineet
+Näe asetuksista, missä tietosi ovat
+Uudelleen piirretty appikuvake
+
+### 앱스토어 (인도네시아어)
+
+Memperbaiki tombol yang tidak bisa ditekan
+Lihat di Pengaturan di mana data Anda disimpan
+Ikon app digambar ulang
+
+### 앱스토어 (노르웨이어(보크말))
+
+Rettet knapper som ikke reagerte på trykk
+Se i Innstillinger hvor dataene dine ligger
+Nytegnet appsymbol
+
+### App Store (nl-NL)
+
+Opgelost: knoppen reageerden niet op tikken
+Bekijk in Instellingen waar je gegevens staan
+Opnieuw getekend appsymbool
+
+### 앱스토어 (폴란드어)
+
+Naprawiono przyciski, które nie reagowały
+W Ustawieniach sprawdzisz, gdzie są Twoje dane
+Na nowo narysowana ikona aplikacji
+
+### 앱스토어 (스웨덴어)
+
+Åtgärdat knappar som inte reagerade på tryck
+Se i Inställningar var dina data finns
+Nyritad appsymbol
+
+### 앱스토어 (튀르키예어)
+
+Dokunmaya yanıt vermeyen düğmeler düzeltildi
+Verilerinizin nerede durduğunu Ayarlar’da görün
+Uygulama simgesi yeniden çizildi
+
 ## 2026.49.1
 
 ### 앱스토어 (ko)
