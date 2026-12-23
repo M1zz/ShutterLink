@@ -8,16 +8,14 @@ struct SettingsView: View {
     /// 팁 상품은 앱이 뜬 뒤에 온다. 올 때까지는 요금제와 응원 칸을 통째로 세우지 않는다(빈 머리만 남지 않게).
     @ObservedObject private var tipJar = ShutterLinkSpec.tipJar
     /// 응원한 사람(브론즈부터)에게는 내 회원 카드 줄이 선다.
-    @ObservedObject private var membership = LeeoMembership.shared
 
     var body: some View {
         NavigationStack {
             Form {
-                // 요금제와 응원 - 설정 맨 위. 무료 앱이라 개발자 응원하기 → 내 회원 카드.
-                if tipJar.isAvailable || membership.grade != nil {
+                // 요금제와 응원 - 설정 맨 위. 무료 앱이라 개발자 응원하기만.
+                if tipJar.isAvailable {
                     Section {
                         LeeoTipJarLink<ShutterLinkSpec>(tipJar: tipJar)
-                        LeeoMemberCardRow<ShutterLinkSpec>()
                     } header: {
                         Text(LeeoTipText.planSection)
                     }
