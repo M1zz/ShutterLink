@@ -204,7 +204,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink использует Bluetooth, чтобы соседний iPhone мог работать как пульт затвора."
+            "value" : "ShutterLink использует Bluetooth, чтобы iPhone поблизости мог работать как пульт для съёмки."
           }
         },
         "es" : {
@@ -222,13 +222,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink utilise le Bluetooth pour qu’un iPhone à proximité serve de télécommande de déclencheur."
+            "value" : "ShutterLink utilise le Bluetooth pour qu’un iPhone à proximité puisse servir de déclencheur à distance."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink usa il Bluetooth per far funzionare un iPhone vicino come telecomando dello scatto."
+            "value" : "ShutterLink usa il Bluetooth per permettere a un iPhone vicino di fare da telecomando per lo scatto."
           }
         },
         "pt-BR" : {
@@ -246,7 +246,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink dùng Bluetooth để một chiếc iPhone ở gần có thể làm điều khiển từ xa cho nút chụp."
+            "value" : "ShutterLink dùng Bluetooth để một chiếc iPhone ở gần có thể làm điều khiển chụp từ xa."
           }
         },
         "cs" : {
@@ -276,7 +276,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink memakai Bluetooth agar iPhone di dekatnya dapat berfungsi sebagai pemicu rana jarak jauh."
+            "value" : "ShutterLink memakai Bluetooth agar iPhone di dekat Anda dapat berfungsi sebagai remote rana."
           }
         },
         "nb" : {
@@ -306,7 +306,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink, yakındaki bir iPhone’un uzaktan deklanşör olarak çalışabilmesi için Bluetooth kullanır."
+            "value" : "ShutterLink, yakındaki bir iPhone’un deklanşör kumandası olarak kullanılabilmesi için Bluetooth kullanır."
           }
         }
       }
@@ -323,7 +323,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "사진과 동영상을 촬영하고, AR 현수막를 화면에 띄우기 위해 카메라를 사용합니다."
+            "value" : "사진과 동영상을 촬영하고, AR 현수막을 화면에 띄우기 위해 카메라를 사용합니다."
           }
         },
         "ja" : {
@@ -359,7 +359,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink usa la cámara para hacer fotos y vídeos y para colocar una pancarta AR en la escena."
+            "value" : "ShutterLink usa la cámara para hacer fotos y vídeos y para colocar una pancarta de realidad aumentada en la escena."
           }
         },
         "de" : {
@@ -407,7 +407,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink bruger kameraet til at tage billeder og videoer og til at placere et AR-banner i scenen."
+            "value" : "ShutterLink bruger kameraet til at tage billeder og videoer og til at vise et AR-banner i billedet."
           }
         },
         "el" : {
@@ -425,13 +425,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink memakai kamera untuk mengambil foto dan video serta menempatkan spanduk AR di tempat Anda."
+            "value" : "ShutterLink memakai kamera untuk mengambil foto dan video serta menampilkan spanduk AR di layar."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink bruker kameraet til å ta bilder og videoer og til å plassere et AR-banner i scenen."
+            "value" : "ShutterLink bruker kameraet til å ta bilder og videoer og til å vise et AR-banner i bildet."
           }
         },
         "nl" : {
@@ -508,7 +508,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink graba audio con tus vídeos y escucha una palmada cuando el disparador por palmada está activado."
+            "value" : "ShutterLink graba audio con tus vídeos y detecta las palmadas cuando el disparo por palmada está activado."
           }
         },
         "de" : {
@@ -526,7 +526,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink registra l’audio dei video e ascolta un applauso quando lo scatto con applauso è attivo."
+            "value" : "ShutterLink registra l’audio dei video e rileva il battito di mani quando lo scatto con applauso è attivo."
           }
         },
         "pt-BR" : {
@@ -544,7 +544,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink ghi âm thanh cùng video và lắng nghe tiếng vỗ tay khi bật chụp bằng tiếng vỗ tay."
+            "value" : "ShutterLink ghi âm thanh cùng video và lắng nghe tiếng vỗ tay khi bạn bật “Chụp bằng tiếng vỗ tay”."
           }
         },
         "cs" : {
@@ -598,7 +598,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink spelar in ljud till dina videor och lyssnar efter ett handklapp när klapputlösaren är på."
+            "value" : "ShutterLink spelar in ljud till dina videor och lyssnar efter en handklappning när klapputlösaren är på."
           }
         },
         "tr" : {
@@ -615,7 +615,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink saves your photos and videos to your library."
+            "value" : "ShutterLink saves your photos and videos to your photo library."
           }
         },
         "ko" : {
@@ -633,7 +633,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink saves your photos and videos to your library."
+            "value" : "ShutterLink saves your photos and videos to your photo library."
           }
         },
         "zh-Hans" : {
@@ -645,7 +645,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink 會將你拍攝的照片和影片儲存到相簿。"
+            "value" : "ShutterLink 會將你拍攝的照片和影片儲存到照片圖庫。"
           }
         },
         "ru" : {
@@ -663,7 +663,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink speichert deine Fotos und Videos in deiner Fotomediathek."
+            "value" : "ShutterLink sichert deine Fotos und Videos in deiner Fotomediathek."
           }
         },
         "fr" : {
@@ -675,7 +675,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink salva le tue foto e i tuoi video nella libreria."
+            "value" : "ShutterLink salva le tue foto e i tuoi video nella libreria Foto."
           }
         },
         "pt-BR" : {
@@ -699,7 +699,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink ukládá vaše fotky a videa do knihovny."
+            "value" : "ShutterLink ukládá vaše fotky a videa do knihovny fotek."
           }
         },
         "da" : {

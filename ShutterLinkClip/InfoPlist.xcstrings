@@ -180,7 +180,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くの撮影用iPhoneを操作するために、Bluetoothを使用します。"
+            "value" : "近くにある撮影側のiPhoneを操作するために、Bluetoothを使用します。"
           }
         },
         "en-GB" : {
@@ -192,7 +192,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink 遥控器使用蓝牙控制附近的拍摄 iPhone。"
+            "value" : "ShutterLink 遥控器使用蓝牙控制附近拍摄用的 iPhone。"
           }
         },
         "zh-Hant" : {
@@ -204,7 +204,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пульт ShutterLink использует Bluetooth, чтобы управлять соседним iPhone, который снимает."
+            "value" : "Пульт ShutterLink использует Bluetooth, чтобы управлять снимающим iPhone поблизости."
           }
         },
         "es" : {
@@ -228,7 +228,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il telecomando ShutterLink usa il Bluetooth per controllare l’iPhone fotocamera vicino."
+            "value" : "Il telecomando ShutterLink usa il Bluetooth per controllare l’iPhone vicino che fa da fotocamera."
           }
         },
         "pt-BR" : {
@@ -240,19 +240,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "รีโมต ShutterLink ใช้ Bluetooth เพื่อควบคุม iPhone ตัวถ่ายภาพที่อยู่ใกล้ ๆ"
+            "value" : "รีโมต ShutterLink ใช้ Bluetooth เพื่อควบคุม iPhone ที่เป็นกล้องซึ่งอยู่ใกล้ ๆ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Điều khiển ShutterLink dùng Bluetooth để điều khiển iPhone chụp ở gần."
+            "value" : "Điều khiển ShutterLink dùng Bluetooth để điều khiển iPhone làm camera ở gần."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ovladač ShutterLink používá Bluetooth k ovládání blízkého iPhonu s fotoaparátem."
+            "value" : "Ovladač ShutterLink používá Bluetooth k ovládání blízkého iPhonu, který fotí."
           }
         },
         "da" : {
@@ -317,7 +317,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink Remote saves the photos you took to your library."
+            "value" : "ShutterLink Remote saves the photos you take to your photo library."
           }
         },
         "ko" : {
@@ -335,7 +335,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink Remote saves the photos you took to your library."
+            "value" : "ShutterLink Remote saves the photos you take to your photo library."
           }
         },
         "zh-Hans" : {
@@ -347,7 +347,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ShutterLink 遙控器會將你拍攝的照片儲存到相簿。"
+            "value" : "ShutterLink 遙控器會將你拍攝的照片儲存到照片圖庫。"
           }
         },
         "ru" : {
@@ -365,7 +365,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die ShutterLink Fernbedienung speichert die von dir aufgenommenen Fotos in deiner Fotomediathek."
+            "value" : "Die ShutterLink Fernbedienung sichert die von dir aufgenommenen Fotos in deiner Fotomediathek."
           }
         },
         "fr" : {
@@ -377,7 +377,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il telecomando ShutterLink salva nella libreria le foto che scatti."
+            "value" : "Il telecomando ShutterLink salva nella libreria Foto le foto che scatti."
           }
         },
         "pt-BR" : {
@@ -401,7 +401,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ovladač ShutterLink ukládá pořízené fotky do vaší knihovny."
+            "value" : "Ovladač ShutterLink ukládá pořízené fotky do vaší knihovny fotek."
           }
         },
         "da" : {

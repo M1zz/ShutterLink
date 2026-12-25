@@ -12,7 +12,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "手首からタップで撮影"
+            "value" : "手首でタップして撮影"
           }
         },
         "en-GB" : {
@@ -102,13 +102,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ota kuvia ranteesta"
+            "value" : "Laukaise kamera ranteestasi"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ketuk untuk memotret dari pergelangan"
+            "value" : "Ketuk untuk memotret dari pergelangan tangan"
           }
         },
         "nb" : {
@@ -138,7 +138,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bileğinizden dokunup çekin"
+            "value" : "Bileğinizden tek dokunuşla çekin"
           }
         }
       }
@@ -178,7 +178,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пульт затвора"
+            "value" : "Пульт для съёмки"
           }
         },
         "es" : {
@@ -202,13 +202,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scatto remoto"
+            "value" : "Telecomando per scattare"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disparador remoto"
+            "value" : "Controle do obturador"
           }
         },
         "th" : {
@@ -220,7 +220,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Điều khiển màn trập"
+            "value" : "Điều khiển chụp ảnh"
           }
         },
         "cs" : {
@@ -244,7 +244,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kauko-ohjattu laukaisin"
+            "value" : "Kaukolaukaisin"
           }
         },
         "id" : {
@@ -280,7 +280,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uzaktan deklanşör"
+            "value" : "Deklanşör kumandası"
           }
         }
       }
