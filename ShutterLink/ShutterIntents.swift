@@ -32,7 +32,7 @@ struct ShutterLinkShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: TakeShotIntent(),
-            phrases: ["Take a photo with \(.applicationName)", "\(.applicationName) shoot"],
+            phrases: ["Take a picture with \(.applicationName)", "Take a photo with \(.applicationName)", "\(.applicationName) shoot"],
             shortTitle: "Take a Shot",
             systemImageName: "camera.shutter.button"
         )

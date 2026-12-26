@@ -5,8 +5,10 @@ final class VoicePrompter {
     private let synthesizer = AVSpeechSynthesizer()
 
     private var voice: AVSpeechSynthesisVoice? {
+        // 화면 언어와 같은 목소리로 읽는다. 언어만 주면 엉뚱한 지역 목소리가 잡히는 것만 지역까지 적는다.
         let language = Bundle.main.preferredLocalizations.first ?? "en"
-        return AVSpeechSynthesisVoice(language: language == "ko" ? "ko-KR" : "en-US")
+        let regional = ["en": "en-US", "fr": "fr-FR", "nl": "nl-NL", "zh-Hant": "zh-TW"]
+        return AVSpeechSynthesisVoice(language: regional[language] ?? language)
     }
 
     func speakCount(_ number: Int) {
