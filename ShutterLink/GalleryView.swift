@@ -124,6 +124,7 @@ struct GalleryView: View {
                 Spacer()
                 Text("\(selection.count) selected")
                     .font(.body)
+                    .leeoRolling(selection.count)
                 Spacer()
                 Button(role: .destructive) {
                     confirmDelete = true
@@ -194,6 +195,8 @@ private struct ShotDetailView: View {
     @Environment(\.dismiss) private var dismiss
     /// Full-size photos are tens of megapixels; decode a screen-sized copy off the main thread, once.
     @State private var photo: UIImage?
+    /// 다른 장을 베스트로 고를 때마다 사진 위에서 별이 터진다.
+    @State private var bestMarks = 0
 
     var body: some View {
         NavigationStack {
@@ -203,12 +206,15 @@ private struct ShotDetailView: View {
                     case .photo:
                         if let photo {
                             Image(uiImage: photo).resizable().scaledToFit()
+                                .transition(.leeoBlur)
                         }
                     case .video:
                         VideoPlayer(player: AVPlayer(url: store.fileURL(for: shot)))
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .animation(.easeOut(duration: 0.45), value: photo != nil)
+                .leeoBurst(trigger: bestMarks, symbol: "star.fill", color: .yellow)
 
                 if let burstID = shot.burstID {
                     burstStrip(burstID)
@@ -256,6 +262,7 @@ private struct ShotDetailView: View {
                 HStack(spacing: 6) {
                     ForEach(store.shots(inBurst: burstID).reversed()) { frame in
                         Button {
+                            if !frame.isBest { bestMarks += 1 }
                             store.markBest(frame.id, inBurst: burstID)
                         } label: {
                             ZStack(alignment: .topLeading) {
