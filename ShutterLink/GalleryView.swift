@@ -62,24 +62,28 @@ struct GalleryView: View {
                 .pickerStyle(.segmented)
                 .padding()
 
-                if visible.isEmpty {
-                    ContentUnavailableView("No shots yet", systemImage: "photo.on.rectangle.angled")
-                } else {
-                    ScrollView {
-                        // 찍은 것을 보러 온 자리. 쌓인 장수가 숫자로 보일 때만, 드물게 응원을 부탁한다.
-                        if !selecting {
-                            LeeoTipAskSlot<ShutterLinkSpec>(tipJar: ShutterLinkSpec.tipJar,
-                                                            reached: ShutterLinkTipMoments.reached(shots: store.shots.count))
-                                .padding(.horizontal)
-                                .padding(.bottom, 12)
-                        }
-                        LazyVGrid(columns: columns, spacing: 2) {
-                            ForEach(visible) { shot in
-                                cell(for: shot)
+                Group {
+                    if visible.isEmpty {
+                        ContentUnavailableView("No shots yet", systemImage: "photo.on.rectangle.angled")
+                    } else {
+                        ScrollView {
+                            // 찍은 것을 보러 온 자리. 쌓인 장수가 숫자로 보일 때만, 드물게 응원을 부탁한다.
+                            if !selecting {
+                                LeeoTipAskSlot<ShutterLinkSpec>(tipJar: ShutterLinkSpec.tipJar,
+                                                                reached: ShutterLinkTipMoments.reached(shots: store.shots.count))
+                                    .padding(.horizontal)
+                                    .padding(.bottom, 12)
+                            }
+                            LazyVGrid(columns: columns, spacing: 2) {
+                                ForEach(visible) { shot in
+                                    cell(for: shot)
+                                }
                             }
                         }
                     }
                 }
+                // 옆으로 돌리기: 전체 · 베스트 · 영상은 같은 갤러리의 옆자리다.
+                .leeoPan(Filter.allCases.firstIndex(of: filter) ?? 0)
             }
             .navigationTitle("Gallery")
             .navigationBarTitleDisplayMode(.inline)
